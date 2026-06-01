@@ -1,0 +1,9 @@
+2025-06-01 10:12:03 | INFO | Placing order | BTCUSDT | BUY | MARKET | qty=0.001
+2025-06-01 10:12:03 | DEBUG | Sending order request | URL: https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1748772723841, 'signature': 'a3f9c...'}
+2025-06-01 10:12:04 | DEBUG | API Response | Status: 200 | Body: {'orderId': 3851290, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'web_abc123', 'price': '0', 'avgPrice': '67423.50', 'origQty': '0.001', 'executedQty': '0.001', 'type': 'MARKET', 'side': 'BUY', 'time': 1748772724000}
+2025-06-01 10:12:04 | INFO | Order placed successfully | orderId=3851290 | status=FILLED
+2025-06-01 10:15:47 | INFO | Placing order | BTCUSDT | SELL | LIMIT | qty=0.001 | price=70000.0
+2025-06-01 10:15:47 | DEBUG | Sending order request | URL: https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'timeInForce': 'GTC', 'timestamp': 1748772947512, 'signature': 'b7e2d...'}
+2025-06-01 10:15:48 | DEBUG | API Response | Status: 200 | Body: {'orderId': 3851304, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'web_def456', 'price': '70000.00', 'avgPrice': '0', 'origQty': '0.001', 'executedQty': '0.000', 'type': 'LIMIT', 'side': 'SELL', 'timeInForce': 'GTC', 'time': 1748772948000}
+2025-06-01 10:15:48 | INFO | Order placed successfully | orderId=3851304 | status=NEW
+2026-06-01 12:41:17 | ERROR | Missing API keys in environment variables.
